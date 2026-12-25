@@ -1,0 +1,36 @@
+/* Світла й темна тема — за налаштуванням телефона. */
+:root {
+  color-scheme: light dark;
+  --bg: #F4F2EE; --surface: #FFFFFF; --text: #11131A; --muted: #565C68;
+  --primary: #3A35D9; --on-primary: #FFFFFF; --tint: #E7E6FD; --border: #DDDAD3; --danger: #B8232A;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0B0D14; --surface: #171A25; --text: #F3F4F8; --muted: #A9AFBD;
+    --primary: #A9A6FF; --on-primary: #0B0D14; --tint: #26274A; --border: #2A2E3D; --danger: #FF7A7A;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 1.0625rem/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; overflow-wrap: break-word; }
+header, main, footer { max-width: 42rem; margin: 0 auto; padding: 0 1.125rem; }
+header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .25rem 1rem; padding-top: .75rem; }
+.brand { font-weight: 800; font-size: 1.125rem; color: var(--text); text-decoration: none; }
+a { color: var(--primary); text-underline-offset: .18em; }
+a:focus-visible { outline: 3px solid var(--primary); outline-offset: 3px; border-radius: 4px; }
+header a, footer a { display: inline-flex; align-items: center; min-height: 48px; }
+h1 { font-size: clamp(1.75rem, 7.5vw, 2.5rem); line-height: 1.15; letter-spacing: -.02em; margin: 1.25rem 0 .75rem; text-wrap: balance; }
+h2 { font-size: 1.3125rem; line-height: 1.25; margin: 2.25rem 0 .5rem; text-wrap: balance; }
+p, ul, ol { margin: 0 0 .9rem; }
+ul, ol { padding-left: 1.25rem; }
+li { margin-bottom: .4rem; }
+.lead { font-size: 1.1875rem; }
+.note { color: var(--muted); font-size: .9375rem; }
+.card { background: var(--surface); border-radius: 20px; padding: 1.125rem 1.125rem .4rem; margin: 1.25rem 0; }
+.card h2 { margin-top: 0; }
+table { width: 100%; border-collapse: collapse; margin: 0 0 1rem; font-size: 1rem; }
+th, td { text-align: left; vertical-align: top; padding: .6rem .5rem .6rem 0; border-bottom: 1px solid var(--border); }
+th { font-weight: 650; }
+td:last-child, th:last-child { width: 42%; padding-right: 0; }
+footer { margin-top: 3rem; padding-bottom: 2rem; border-top: 1px solid var(--border); font-size: .9375rem; }
+footer nav { display: flex; flex-wrap: wrap; gap: 0 1.25rem; }
